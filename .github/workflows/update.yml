@@ -82,6 +82,11 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
         run: |
-          others=$(gh run list --workflow update.yml --limit 20 --json databaseId,status \
-            -q "[.[] | select(.databaseId != ${{ github.run_id }}) | select(.status != \"completed\")] | length")
+          # Count other updates that are genuinely waiting or running. A run GitHub left
+          # "queued" for over an hour is a glitch (it never gets jobs), so it doesn't count;
+          # otherwise one stuck run would stop the chain for good.
+          cutoff=$(date -u -d '-1 hour' +%Y-%m-%dT%H:%M:%SZ)
+          others=$(gh run list --workflow update.yml --limit 30 --json databaseId,status,createdAt \
+            -q "[.[] | select(.databaseId != ${{ github.run_id }}) | select(.status != \"completed\")
+                 | select(.status == \"in_progress\" or .createdAt > \"$cutoff\")] | length")
           if [ "$others" -eq 0 ]; then gh workflow run update.yml --ref master; else echo "$others run(s) already pending"; fi
