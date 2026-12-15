@@ -653,7 +653,9 @@
       "topic": "tech",
       "home": "https://importai.substack.com",
       "urls": [
-        "https://importai.substack.com/feed"
+        "https://jack-clark.net/feed/",
+        "https://importai.substack.com/feed",
+        "https://news.google.com/rss/search?q=%22Import+AI%22+Jack+Clark+when:7d&hl=en-US&gl=US&ceid=US:en"
       ]
     },
     {
