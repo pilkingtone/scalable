@@ -75,7 +75,8 @@
       "urls": [
         "https://venturebeat.com/feed/",
         "https://venturebeat.com/category/ai/feed/",
-        "https://feeds.feedburner.com/venturebeat/SZYF"
+        "https://feeds.feedburner.com/venturebeat/SZYF",
+        "https://news.google.com/rss/search?q=site:venturebeat.com+when:3d&hl=en-US&gl=US&ceid=US:en"
       ]
     },
     {
@@ -548,6 +549,204 @@
       "topic": "tech",
       "home": "https://kotaku.com",
       "url": "https://kotaku.com/rss"
+    },
+    {
+      "name": "InformationWeek",
+      "topic": "tech",
+      "home": "https://www.informationweek.com",
+      "urls": [
+        "https://www.informationweek.com/rss.xml",
+        "https://news.google.com/rss/search?q=site:informationweek.com+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "HackerNoon",
+      "topic": "tech",
+      "home": "https://www.hackernoon.com",
+      "urls": [
+        "https://hackernoon.com/feed",
+        "https://news.google.com/rss/search?q=site:hackernoon.com+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Macworld",
+      "topic": "tech",
+      "home": "https://www.macworld.com",
+      "urls": [
+        "https://www.macworld.com/feed",
+        "https://news.google.com/rss/search?q=site:macworld.com+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Tech in Asia",
+      "topic": "tech",
+      "home": "https://www.techinasia.com",
+      "urls": [
+        "https://www.techinasia.com/feed",
+        "https://news.google.com/rss/search?q=site:techinasia.com+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Gigaom",
+      "topic": "tech",
+      "home": "https://www.gigaom.com",
+      "urls": [
+        "https://gigaom.com/feed/",
+        "https://news.google.com/rss/search?q=site:gigaom.com+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Techdirt",
+      "topic": "tech",
+      "home": "https://www.techdirt.com",
+      "urls": [
+        "https://www.techdirt.com/feed/",
+        "https://news.google.com/rss/search?q=site:techdirt.com+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "ExtremeTech",
+      "topic": "tech",
+      "home": "https://www.extremetech.com",
+      "urls": [
+        "https://www.extremetech.com/feed",
+        "https://news.google.com/rss/search?q=site:extremetech.com+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "TorrentFreak",
+      "topic": "tech",
+      "home": "https://www.torrentfreak.com",
+      "urls": [
+        "https://torrentfreak.com/feed/",
+        "https://news.google.com/rss/search?q=site:torrentfreak.com+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "The Loop",
+      "topic": "tech",
+      "home": "https://www.loopinsight.com",
+      "urls": [
+        "https://www.loopinsight.com/feed/",
+        "https://news.google.com/rss/search?q=site:loopinsight.com+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "TechNewsWorld",
+      "topic": "tech",
+      "home": "https://www.technewsworld.com",
+      "urls": [
+        "https://www.technewsworld.com/rss-feed",
+        "https://news.google.com/rss/search?q=site:technewsworld.com+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Trusted Reviews",
+      "topic": "tech",
+      "home": "https://www.trustedreviews.com",
+      "urls": [
+        "https://www.trustedreviews.com/feed",
+        "https://news.google.com/rss/search?q=site:trustedreviews.com+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "e27",
+      "topic": "tech",
+      "home": "https://www.e27.co",
+      "urls": [
+        "https://e27.co/feed/",
+        "https://news.google.com/rss/search?q=site:e27.co+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Komando.com",
+      "topic": "tech",
+      "home": "https://www.komando.com",
+      "urls": [
+        "https://www.komando.com/feed/",
+        "https://news.google.com/rss/search?q=site:komando.com+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "TalkAndroid",
+      "topic": "tech",
+      "home": "https://www.talkandroid.com",
+      "urls": [
+        "https://www.talkandroid.com/feed/",
+        "https://news.google.com/rss/search?q=site:talkandroid.com+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "groovyPost",
+      "topic": "tech",
+      "home": "https://www.groovypost.com",
+      "urls": [
+        "https://www.groovypost.com/feed/",
+        "https://news.google.com/rss/search?q=site:groovypost.com+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Technology Personalized",
+      "topic": "tech",
+      "home": "https://www.techpp.com",
+      "urls": [
+        "https://techpp.com/feed/",
+        "https://news.google.com/rss/search?q=site:techpp.com+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "KnowTechie",
+      "topic": "tech",
+      "home": "https://www.knowtechie.com",
+      "urls": [
+        "https://knowtechie.com/feed/",
+        "https://news.google.com/rss/search?q=site:knowtechie.com+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Tech Business News",
+      "topic": "tech",
+      "home": "https://techbusinessnews.com.au",
+      "urls": [
+        "https://www.techbusinessnews.com.au/feed/",
+        "https://news.google.com/rss/search?q=site:techbusinessnews.com.au+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Techthelead",
+      "topic": "tech",
+      "home": "https://www.techthelead.com",
+      "urls": [
+        "https://techthelead.com/feed/",
+        "https://news.google.com/rss/search?q=site:techthelead.com+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Tech Commuters",
+      "topic": "tech",
+      "home": "https://www.techcommuters.com",
+      "urls": [
+        "https://techcommuters.com/feed/",
+        "https://news.google.com/rss/search?q=site:techcommuters.com+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Gizmodo",
+      "topic": "tech",
+      "home": "https://www.gizmodo.com",
+      "urls": [
+        "https://gizmodo.com/feed",
+        "https://news.google.com/rss/search?q=site:gizmodo.com+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Tech.eu",
+      "topic": "tech",
+      "home": "https://www.tech.eu",
+      "urls": [
+        "https://tech.eu/feed/",
+        "https://news.google.com/rss/search?q=site:tech.eu+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
     },
     {
       "name": "The New York Times \u00b7 Business",
