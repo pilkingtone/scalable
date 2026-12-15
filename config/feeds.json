@@ -605,6 +605,15 @@
       ]
     },
     {
+      "name": "The New Things",
+      "topic": "tech",
+      "home": "https://thenewthings.com",
+      "urls": [
+        "https://rss.beehiiv.com/feeds/1vJYynypCP.xml",
+        "https://news.google.com/rss/search?q=site:thenewthings.com+when:7d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
       "name": "The New York Times \u00b7 Business",
       "topic": "business",
       "home": "https://www.nytimes.com/section/business",
