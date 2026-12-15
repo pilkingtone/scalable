@@ -225,6 +225,7 @@ def run(out_dir: Path = OUT_DIR, max_age_hours: float = 0.5) -> dict:
                 if "news.google.com" in url:   # Google News appends " - Outlet" to titles
                     for i in items:
                         i["title"] = re.sub(r"\s+[-–]\s+[^-–]{2,40}$", "", i["title"])
+                        i["summary"] = ""          # its "summary" only repeats the headline
             except Exception as e:  # noqa: BLE001 - one bad feed must not sink the page
                 errors.append(str(e)[:120])
                 continue
