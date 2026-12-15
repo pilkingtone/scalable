@@ -222,6 +222,9 @@ def run(out_dir: Path = OUT_DIR, max_age_hours: float = 0.5) -> dict:
         for url in src.get("urls") or [src["url"]]:
             try:
                 items = parse_feed(get(url, max_age_hours=max_age_hours, timeout=20))
+                if "news.google.com" in url:   # Google News appends " - Outlet" to titles
+                    for i in items:
+                        i["title"] = re.sub(r"\s+[-–]\s+[^-–]{2,40}$", "", i["title"])
             except Exception as e:  # noqa: BLE001 - one bad feed must not sink the page
                 errors.append(str(e)[:120])
                 continue

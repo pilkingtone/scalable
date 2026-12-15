@@ -463,6 +463,99 @@
       "url": "https://moxie.foxnews.com/google-publisher/tech.xml"
     },
     {
+      "name": "Vox \u00b7 Technology",
+      "topic": "tech",
+      "home": "https://www.vox.com/technology",
+      "urls": [
+        "https://www.vox.com/rss/technology/index.xml",
+        "https://news.google.com/rss/search?q=site:vox.com/technology+when:2d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Reuters \u00b7 Technology",
+      "topic": "tech",
+      "home": "https://www.reuters.com/technology/",
+      "url": "https://news.google.com/rss/search?q=site:reuters.com/technology+when:2d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "name": "Axios \u00b7 Technology",
+      "topic": "tech",
+      "home": "https://www.axios.com/technology",
+      "urls": [
+        "https://api.axios.com/feed/technology",
+        "https://news.google.com/rss/search?q=site:axios.com/technology+when:2d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "SFGATE \u00b7 Tech",
+      "topic": "tech",
+      "home": "https://www.sfgate.com/tech/",
+      "urls": [
+        "https://www.sfgate.com/tech/feed/Tech-News-447.php",
+        "https://news.google.com/rss/search?q=site:sfgate.com/tech+when:2d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "How-To Geek",
+      "topic": "tech",
+      "home": "https://www.howtogeek.com",
+      "url": "https://www.howtogeek.com/feed/"
+    },
+    {
+      "name": "MakeUseOf",
+      "topic": "tech",
+      "home": "https://www.makeuseof.com",
+      "url": "https://www.makeuseof.com/feed/"
+    },
+    {
+      "name": "ReadWrite",
+      "topic": "tech",
+      "home": "https://readwrite.com",
+      "url": "https://readwrite.com/feed/"
+    },
+    {
+      "name": "BGR",
+      "topic": "tech",
+      "home": "https://bgr.com",
+      "url": "https://bgr.com/feed/"
+    },
+    {
+      "name": "Daring Fireball",
+      "topic": "tech",
+      "home": "https://daringfireball.net",
+      "url": "https://daringfireball.net/feeds/main"
+    },
+    {
+      "name": "Six Colors",
+      "topic": "tech",
+      "home": "https://sixcolors.com",
+      "url": "https://sixcolors.com/feed/"
+    },
+    {
+      "name": "gHacks",
+      "topic": "tech",
+      "home": "https://www.ghacks.net",
+      "url": "https://www.ghacks.net/feed/"
+    },
+    {
+      "name": "iMore",
+      "topic": "tech",
+      "home": "https://www.imore.com",
+      "url": "https://www.imore.com/rss"
+    },
+    {
+      "name": "Polygon",
+      "topic": "tech",
+      "home": "https://www.polygon.com",
+      "url": "https://www.polygon.com/rss/index.xml"
+    },
+    {
+      "name": "Kotaku",
+      "topic": "tech",
+      "home": "https://kotaku.com",
+      "url": "https://kotaku.com/rss"
+    },
+    {
       "name": "The New York Times \u00b7 Business",
       "topic": "business",
       "home": "https://www.nytimes.com/section/business",
@@ -664,8 +757,15 @@
       "home": "https://www.huffpost.com/news/business",
       "urls": [
         "https://chaski.huffpost.com/us/auto/vertical/business",
-        "https://www.huffpost.com/section/business/feed"
+        "https://www.huffpost.com/section/business/feed",
+        "https://news.google.com/rss/search?q=site:huffpost.com+business+when:2d&hl=en-US&gl=US&ceid=US:en"
       ]
+    },
+    {
+      "name": "Reuters \u00b7 Business",
+      "topic": "business",
+      "home": "https://www.reuters.com/business/",
+      "url": "https://news.google.com/rss/search?q=site:reuters.com/business+when:2d&hl=en-US&gl=US&ceid=US:en"
     },
     {
       "name": "WSJ \u00b7 Markets",
@@ -675,6 +775,12 @@
         "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain",
         "https://feeds.a.dj.com/rss/RSSMarketsMain.xml"
       ]
+    },
+    {
+      "name": "Reuters \u00b7 Markets",
+      "topic": "markets",
+      "home": "https://www.reuters.com/markets/",
+      "url": "https://news.google.com/rss/search?q=site:reuters.com/markets+when:2d&hl=en-US&gl=US&ceid=US:en"
     },
     {
       "name": "CNN",
@@ -706,7 +812,8 @@
       "home": "https://www.huffpost.com",
       "urls": [
         "https://chaski.huffpost.com/us/auto/vertical/front-page",
-        "https://www.huffpost.com/section/front-page/feed"
+        "https://www.huffpost.com/section/front-page/feed",
+        "https://news.google.com/rss/search?q=site:huffpost.com/entry+when:2d&hl=en-US&gl=US&ceid=US:en"
       ]
     },
     {
@@ -753,6 +860,36 @@
       "topic": "news",
       "home": "https://www.nytimes.com/section/us",
       "url": "https://rss.nytimes.com/services/xml/rss/nyt/US.xml"
+    },
+    {
+      "name": "Vox",
+      "topic": "news",
+      "home": "https://www.vox.com",
+      "url": "https://www.vox.com/rss/index.xml"
+    },
+    {
+      "name": "Reuters",
+      "topic": "news",
+      "home": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/search?q=site:reuters.com/world+OR+site:reuters.com/legal+when:2d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "name": "ProPublica",
+      "topic": "news",
+      "home": "https://www.propublica.org",
+      "urls": [
+        "https://www.propublica.org/feeds/propublica/main",
+        "https://feeds.propublica.org/propublica/main"
+      ]
+    },
+    {
+      "name": "SFGATE",
+      "topic": "news",
+      "home": "https://www.sfgate.com",
+      "urls": [
+        "https://www.sfgate.com/bayarea/feed/Bay-Area-News-429.php",
+        "https://news.google.com/rss/search?q=site:sfgate.com+when:2d&hl=en-US&gl=US&ceid=US:en"
+      ]
     }
   ],
   "story_hours": 72,
