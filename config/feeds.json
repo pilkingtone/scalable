@@ -614,6 +614,99 @@
       ]
     },
     {
+      "name": "MIT News \u00b7 AI",
+      "topic": "tech",
+      "home": "https://news.mit.edu/topic/artificial-intelligence2",
+      "urls": [
+        "https://news.mit.edu/topic/mitartificial-intelligence2-rss.xml",
+        "https://news.google.com/rss/search?q=site:news.mit.edu+AI+when:7d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Towards AI",
+      "topic": "tech",
+      "home": "https://towardsai.net",
+      "urls": [
+        "https://pub.towardsai.net/feed",
+        "https://news.google.com/rss/search?q=site:towardsai.net+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "The Batch",
+      "topic": "tech",
+      "home": "https://www.deeplearning.ai/the-batch/",
+      "urls": [
+        "https://www.deeplearning.ai/the-batch/feed/",
+        "https://news.google.com/rss/search?q=site:deeplearning.ai/the-batch+when:7d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Simon Willison",
+      "topic": "tech",
+      "home": "https://simonwillison.net",
+      "urls": [
+        "https://simonwillison.net/atom/everything/"
+      ]
+    },
+    {
+      "name": "Import AI",
+      "topic": "tech",
+      "home": "https://importai.substack.com",
+      "urls": [
+        "https://importai.substack.com/feed"
+      ]
+    },
+    {
+      "name": "One Useful Thing",
+      "topic": "tech",
+      "home": "https://www.oneusefulthing.org",
+      "urls": [
+        "https://www.oneusefulthing.org/feed"
+      ]
+    },
+    {
+      "name": "Interconnects",
+      "topic": "tech",
+      "home": "https://www.interconnects.ai",
+      "urls": [
+        "https://www.interconnects.ai/feed"
+      ]
+    },
+    {
+      "name": "Last Week in AI",
+      "topic": "tech",
+      "home": "https://lastweekin.ai",
+      "urls": [
+        "https://lastweekin.ai/feed"
+      ]
+    },
+    {
+      "name": "MarkTechPost",
+      "topic": "tech",
+      "home": "https://www.marktechpost.com",
+      "urls": [
+        "https://www.marktechpost.com/feed/",
+        "https://news.google.com/rss/search?q=site:marktechpost.com+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "AI News",
+      "topic": "tech",
+      "home": "https://www.artificialintelligence-news.com",
+      "urls": [
+        "https://www.artificialintelligence-news.com/feed/",
+        "https://news.google.com/rss/search?q=site:artificialintelligence-news.com+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Hugging Face Blog",
+      "topic": "tech",
+      "home": "https://huggingface.co/blog",
+      "urls": [
+        "https://huggingface.co/blog/feed.xml"
+      ]
+    },
+    {
       "name": "The New York Times \u00b7 Business",
       "topic": "business",
       "home": "https://www.nytimes.com/section/business",
