@@ -6,7 +6,12 @@ The top tech and business stories, all in one place. A headline aggregator in th
 - **Columns**: a box per source with its latest headlines (hover for the publisher's summary).
 - **List**: every headline in the topic, newest first.
 - **Category chips** (AI, Big Tech, Startups & Venture, Gadgets & Hardware, Security & Privacy, ... TechCrunch's topics, consolidated) filter any page and view; the list and their keyword patterns live in `config/feeds.json` under `categories`.
-- **Search** filters everything; a sun button switches light and dark.
+- **Search** covers every section as you type (press `/` to jump to it, Esc to clear): matching stories first, then other matching headlines, with the search words highlighted. Search addresses (`#search?q=nvidia`) can be shared.
+- **Share** on each story copies a link to it (or opens the phone's share sheet). The link keeps working while the story is on the site, even if its lead headline changes.
+- **Choose sources**: in the Sources list at the bottom, readers can untick outlets to hide their headlines. The choice is saved in their browser only.
+- **Light / Dark** switch in the header.
+- **Quiet feeds**: the pipeline remembers when each source last had headlines (`data/health.json`). Sources with none for 48 hours are marked "quiet" in the Sources list, and the workflow keeps one GitHub issue titled "Quiet feeds" listing them; it closes itself when they recover.
+- **Data files**: `web/data/feeds.json` (stories, loaded by every page) and `web/data/sources.json` (each source's latest headlines, loaded only for Columns, List and search).
 
 AI notes (optional): if the `ANTHROPIC_API_KEY` repository secret is set, each run asks Claude to write a one-sentence summary, a "Why it matters" line and a short label for the stories on screen, using only the outlets' headlines and feed summaries. Notes are cached in `data/ai_cache.json`, so each story is written once. Without the key, cards show the publisher's own feed summary and no "Why it matters".
 

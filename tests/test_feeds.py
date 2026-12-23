@@ -1,4 +1,4 @@
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 import pytest
 
@@ -281,3 +281,23 @@ def test_deal_posts_are_dropped(title):
 ])
 def test_business_news_with_deal_words_is_kept(title):
     assert not feeds.is_deal_post(title)
+
+
+def test_track_health_flags_sources_quiet_for_two_days(tmp_path):
+    cfg = {"sources": [{"name": "Live"}, {"name": "Dead"}, {"name": "New"}]}
+    health, report = tmp_path / "health.json", tmp_path / "quiet.md"
+    old = NOW - timedelta(hours=50)
+    feeds.track_health({"sources": cfg["sources"][:2]}, {"Live", "Dead"}, old, health, report)  # 50h ago
+    quiet = feeds.track_health(cfg, {"Live"}, NOW, health, report)        # Dead silent since; New just added
+    assert [q["name"] for q in quiet] == ["Dead"]                         # New gets a grace period
+    assert "| Dead |" in report.read_text()
+    assert feeds.track_health(cfg, {"Live", "Dead", "New"}, NOW, health, report) == []
+    assert not report.exists()                                            # report removed on recovery
+
+
+def test_link_only_summaries_are_dropped():
+    xml = ("<rss><channel><item><title>Show HN: a thing</title><link>https://x.dev/a</link>"
+           "<pubDate>Tue, 15 Dec 2026 10:00:00 GMT</pubDate>"
+           "<description>Article URL: https://x.dev/a Comments URL: https://news.ycombinator.com/item?id=1</description>"
+           "</item></channel></rss>")
+    assert feeds.parse_feed(xml)[0]["summary"] == ""

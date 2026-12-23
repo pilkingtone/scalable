@@ -15,6 +15,7 @@ permissions:
   pages: write
   id-token: write
   actions: write
+  issues: write
 
 jobs:
   build:
@@ -41,7 +42,8 @@ jobs:
         run: |
           git config user.name "scalable-bot"
           git config user.email "scalable-bot@users.noreply.github.com"
-          git add web/data data/ai_cache.json 2>/dev/null || git add web/data
+          git add web/data
+          git add data/health.json data/ai_cache.json 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -m "Update headlines $(date -u +'%F %H:%M')"
           for i in 1 2 3; do
@@ -50,6 +52,20 @@ jobs:
             sleep 5
           done
           exit 1
+      - name: Report quiet feeds in a GitHub issue
+        # One open "Quiet feeds" issue lists sources with no headlines for 2+ days; it
+        # closes itself once they recover.
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          num=$(gh issue list --state open --search 'in:title "Quiet feeds"' --json number -q '.[0].number')
+          if [ -f data/quiet_feeds.md ]; then
+            if [ -n "$num" ]; then gh issue edit "$num" --body-file data/quiet_feeds.md
+            else gh issue create --title "Quiet feeds" --body-file data/quiet_feeds.md; fi
+          elif [ -n "$num" ]; then
+            gh issue close "$num" --comment "All feeds have headlines again."
+          fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: web

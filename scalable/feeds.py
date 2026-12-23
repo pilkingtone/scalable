@@ -23,6 +23,9 @@ from .http import get
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "config" / "feeds.json"
 OUT_DIR = ROOT / "web" / "data"
+HEALTH = ROOT / "data" / "health.json"      # when each source last had headlines
+QUIET_REPORT = ROOT / "data" / "quiet_feeds.md"
+QUIET_HOURS = 48
 ATOM = "{http://www.w3.org/2005/Atom}"
 TAG = re.compile(r"<[^>]+>")
 
@@ -33,6 +36,9 @@ def _text(el, *names) -> str:
         if found is not None and (found.text or "").strip():
             return found.text.strip()
     return ""
+
+
+LINK_ONLY = re.compile(r"^(Article URL|Comments URL|Link):", re.I)
 
 
 def _clean(s: str, limit: int | None = None) -> str:
@@ -119,7 +125,10 @@ def parse_feed(xml: str) -> list[dict]:
     for title, url, when, summary in raw:
         title, url = _clean(title), url.strip()
         if title and url.startswith(("https://", "http://")):
-            out.append({"title": title, "url": url, "published": _when(when), "summary": _clean(summary, 220)})
+            summary = _clean(summary, 220)
+            if LINK_ONLY.match(summary):   # e.g. Hacker News: "Article URL: … Comments URL: …"
+                summary = ""
+            out.append({"title": title, "url": url, "published": _when(when), "summary": summary})
     return sorted(out, key=lambda i: i["published"] or datetime.min.replace(tzinfo=timezone.utc), reverse=True)
 
 
@@ -214,6 +223,44 @@ def is_deal_post(title: str) -> bool:
     return bool(DEAL_PRICE.search(title)) and not MARKET_WORDS.search(title)
 
 
+def track_health(cfg: dict, shown: set[str], now: datetime, path: Path | None = None,
+                 report: Path | None = None) -> list[dict]:
+    """Remember when each source last had headlines; return those quiet for QUIET_HOURS+.
+
+    Also writes a Markdown report of the quiet sources (the workflow posts it as a GitHub
+    issue), or removes it once every source is healthy again.
+    """
+    path, report = path or HEALTH, report or QUIET_REPORT
+    try:
+        seen = json.loads(path.read_text())
+    except (OSError, ValueError):
+        seen = {}
+    names = [c["name"] for c in cfg["sources"]]
+    for n in names:
+        if n in shown or n not in seen:    # a new source gets a grace period from today
+            seen[n] = _iso(now)
+    seen = {n: seen[n] for n in names}
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(seen, indent=1, sort_keys=True) + "\n")
+    quiet = []
+    for n in names:
+        last = datetime.fromisoformat(seen[n])
+        if now - last >= timedelta(hours=QUIET_HOURS):
+            quiet.append({"name": n, "since": seen[n], "days": round((now - last).total_seconds() / 86400, 1)})
+    quiet.sort(key=lambda q: q["since"])
+    if quiet:
+        lines = [f"{len(quiet)} source(s) have had no headlines for {QUIET_HOURS}+ hours. "
+                 "Check their feed URLs in `config/feeds.json`, or remove them.", "",
+                 "| Source | Last headlines | Days quiet |", "|---|---|---|"]
+        lines += [f"| {q['name']} | {q['since'][:16].replace('T', ' ')} UTC | {q['days']} |" for q in quiet]
+        lines += ["", "_Updated automatically by the headline workflow; it closes itself when every feed recovers._"]
+        report.parent.mkdir(parents=True, exist_ok=True)
+        report.write_text("\n".join(lines) + "\n")
+    elif report.exists():
+        report.unlink()
+    return quiet
+
+
 def run(out_dir: Path = OUT_DIR, max_age_hours: float = 0.5) -> dict:
     cfg = json.loads(CONFIG.read_text())
     stale = datetime.now(timezone.utc) - timedelta(days=cfg.get("max_age_days", 10))
@@ -247,16 +294,6 @@ def run(out_dir: Path = OUT_DIR, max_age_hours: float = 0.5) -> dict:
     stories = cluster_stories(fetched, cfg, now)
     from . import ai
     ai_note = ai.enrich(stories, cfg)
-    out = {"generated_at": now.replace(tzinfo=None).isoformat(timespec="seconds") + "Z",
-           "topics": cfg["topics"], "sources": [s for s in sources if s["items"]],
-           "top": top, "stories": _cap(stories, cfg),
-           "ai": ai_note, "warnings": warnings,
-           "categories": cfg.get("categories", []),
-           # Every configured source, for the site's sources list (whether or not it has
-           # headlines on this run).
-           "directory": [{"name": c["name"], "topic": c["topic"], "home": c["home"],
-                          "outlet": c.get("outlet") or c["name"].split(" · ")[0].strip()}
-                         for c in cfg["sources"]]}
     # Explain feeds that loaded but produced no headlines (no items, or all too old).
     shown = {s["name"] for s in sources if s["items"]}
     for src, items in fetched:
@@ -264,8 +301,27 @@ def run(out_dir: Path = OUT_DIR, max_age_hours: float = 0.5) -> dict:
             newest = max((i["published"] for i in items if i["published"]), default=None)
             warnings.append(f"{src['name']}: feed loaded but no recent headlines ({len(items)} items"
                             + (f", newest {newest:%Y-%m-%d})" if newest else ")"))
+    quiet = track_health(cfg, shown, now)
+    generated = now.replace(tzinfo=None).isoformat(timespec="seconds") + "Z"
+    kept = _cap(stories, cfg)
+    for c in kept:
+        c.pop("score", None)
+    out = {"generated_at": generated,
+           "topics": cfg["topics"], "stories": kept,
+           "ai": ai_note, "warnings": warnings, "quiet": quiet,
+           "categories": cfg.get("categories", []),
+           # Every configured source, for the site's sources list (whether or not it has
+           # headlines on this run).
+           "directory": [{"name": c["name"], "topic": c["topic"], "home": c["home"],
+                          "outlet": c.get("outlet") or c["name"].split(" · ")[0].strip()}
+                         for c in cfg["sources"]]}
+    # Per-source headline boxes (Columns / List views, headline search) go in a second file
+    # that the page loads only when needed, so the front page downloads far less.
+    boxes = {"generated_at": generated, "sources": [s for s in sources if s["items"]]}
     out_dir.mkdir(parents=True, exist_ok=True)
-    (out_dir / "feeds.json").write_text(json.dumps(out))
+    compact = {"separators": (",", ":"), "ensure_ascii": False}
+    (out_dir / "feeds.json").write_text(json.dumps(out, **compact), encoding="utf-8")
+    (out_dir / "sources.json").write_text(json.dumps(boxes, **compact), encoding="utf-8")
     ok = sum(1 for s in sources if s["items"])
     print(f"[scalable] {ok}/{len(cfg['sources'])} sources with headlines, {len(stories)} stories "
           f"({sum(1 for c in stories if c['n_sources'] > 1)} covered by 2+ sources)", flush=True)
