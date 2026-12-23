@@ -66,7 +66,10 @@
       "name": "Engadget",
       "topic": "tech",
       "home": "https://www.engadget.com",
-      "url": "https://www.engadget.com/rss.xml"
+      "urls": [
+        "https://www.engadget.com/rss.xml",
+        "https://news.google.com/rss/search?q=site:engadget.com+when:2d&hl=en-US&gl=US&ceid=US:en"
+      ]
     },
     {
       "name": "VentureBeat",
@@ -173,7 +176,10 @@
       "name": "The Register",
       "topic": "tech",
       "home": "https://www.theregister.com",
-      "url": "https://www.theregister.com/headlines.atom"
+      "urls": [
+        "https://www.theregister.com/headlines.atom",
+        "https://news.google.com/rss/search?q=site:theregister.com+when:2d&hl=en-US&gl=US&ceid=US:en"
+      ]
     },
     {
       "name": "Slashdot",
@@ -233,7 +239,10 @@
       "name": "Neowin",
       "topic": "tech",
       "home": "https://www.neowin.net",
-      "url": "https://www.neowin.net/news/rss/"
+      "urls": [
+        "https://www.neowin.net/news/rss/",
+        "https://news.google.com/rss/search?q=site:neowin.net+when:2d&hl=en-US&gl=US&ceid=US:en"
+      ]
     },
     {
       "name": "Lifehacker",
@@ -311,7 +320,10 @@
       "name": "The Decoder",
       "topic": "tech",
       "home": "https://the-decoder.com",
-      "url": "https://the-decoder.com/feed/"
+      "urls": [
+        "https://the-decoder.com/feed/",
+        "https://news.google.com/rss/search?q=site:the-decoder.com+when:2d&hl=en-US&gl=US&ceid=US:en"
+      ]
     },
     {
       "name": "Stratechery",
@@ -821,7 +833,8 @@
       "topic": "ideas",
       "home": "https://www.gsb.stanford.edu/insights",
       "urls": [
-        "https://news.google.com/rss/search?q=site:gsb.stanford.edu/insights+when:7d&hl=en-US&gl=US&ceid=US:en"
+        "https://news.google.com/rss/search?q=site:gsb.stanford.edu/insights+when:14d&hl=en-US&gl=US&ceid=US:en",
+        "https://news.google.com/rss/search?q=site:gsb.stanford.edu+when:14d&hl=en-US&gl=US&ceid=US:en"
       ]
     },
     {
@@ -829,7 +842,8 @@
       "topic": "ideas",
       "home": "https://insight.kellogg.northwestern.edu",
       "urls": [
-        "https://news.google.com/rss/search?q=site:insight.kellogg.northwestern.edu+when:7d&hl=en-US&gl=US&ceid=US:en"
+        "https://news.google.com/rss/search?q=site:insight.kellogg.northwestern.edu+when:14d&hl=en-US&gl=US&ceid=US:en",
+        "https://news.google.com/rss/search?q=site:kellogg.northwestern.edu+when:14d&hl=en-US&gl=US&ceid=US:en"
       ]
     },
     {
@@ -881,14 +895,6 @@
       ]
     },
     {
-      "name": "strategy+business",
-      "topic": "ideas",
-      "home": "https://www.strategy-business.com",
-      "urls": [
-        "https://news.google.com/rss/search?q=site:strategy-business.com+when:7d&hl=en-US&gl=US&ceid=US:en"
-      ]
-    },
-    {
       "name": "BCG Insights",
       "topic": "ideas",
       "home": "https://www.bcg.com/publications",
@@ -921,15 +927,6 @@
       ]
     },
     {
-      "name": "Charter",
-      "topic": "ideas",
-      "home": "https://www.charterworks.com",
-      "urls": [
-        "https://www.charterworks.com/rss/",
-        "https://news.google.com/rss/search?q=site:charterworks.com+when:7d&hl=en-US&gl=US&ceid=US:en"
-      ]
-    },
-    {
       "name": "The Conversation \u00b7 Business",
       "topic": "ideas",
       "home": "https://theconversation.com/us/business",
@@ -945,14 +942,6 @@
       "urls": [
         "https://www.brookings.edu/feed/",
         "https://news.google.com/rss/search?q=site:brookings.edu+when:3d&hl=en-US&gl=US&ceid=US:en"
-      ]
-    },
-    {
-      "name": "Behavioral Scientist",
-      "topic": "ideas",
-      "home": "https://behavioralscientist.org",
-      "urls": [
-        "https://behavioralscientist.org/feed/"
       ]
     },
     {
@@ -987,6 +976,31 @@
       "urls": [
         "https://knowablemagazine.org/rss",
         "https://news.google.com/rss/search?q=site:knowablemagazine.org+when:7d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Bain Insights",
+      "topic": "ideas",
+      "home": "https://www.bain.com/insights/",
+      "urls": [
+        "https://news.google.com/rss/search?q=site:bain.com/insights+when:14d&hl=en-US&gl=US&ceid=US:en",
+        "https://news.google.com/rss/search?q=site:bain.com+when:14d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "The Conference Board",
+      "topic": "ideas",
+      "home": "https://www.conference-board.org",
+      "urls": [
+        "https://news.google.com/rss/search?q=site:conference-board.org+when:14d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "IESE Insight",
+      "topic": "ideas",
+      "home": "https://www.iese.edu/insight/",
+      "urls": [
+        "https://news.google.com/rss/search?q=site:iese.edu+when:14d&hl=en-US&gl=US&ceid=US:en"
       ]
     },
     {
@@ -1201,15 +1215,6 @@
       ]
     },
     {
-      "name": "CNN \u00b7 Business",
-      "topic": "business",
-      "home": "https://www.cnn.com/business",
-      "urls": [
-        "https://news.google.com/rss/search?q=site:cnn.com/business+when:2d&hl=en-US&gl=US&ceid=US:en"
-      ],
-      "outlet": "CNN"
-    },
-    {
       "name": "AP News \u00b7 Business",
       "topic": "business",
       "home": "https://apnews.com/business",
@@ -1344,7 +1349,8 @@
       "topic": "markets",
       "home": "https://www.calculatedriskblog.com",
       "urls": [
-        "https://www.calculatedriskblog.com/feeds/posts/default"
+        "https://calculatedrisk.substack.com/feed",
+        "https://news.google.com/rss/search?q=site:calculatedrisk.substack.com+when:3d&hl=en-US&gl=US&ceid=US:en"
       ]
     },
     {
