@@ -817,6 +817,179 @@
       "url": "https://www.fastcompany.com/section/leadership/rss"
     },
     {
+      "name": "Stanford GSB Insights",
+      "topic": "ideas",
+      "home": "https://www.gsb.stanford.edu/insights",
+      "urls": [
+        "https://news.google.com/rss/search?q=site:gsb.stanford.edu/insights+when:7d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Kellogg Insight",
+      "topic": "ideas",
+      "home": "https://insight.kellogg.northwestern.edu",
+      "urls": [
+        "https://news.google.com/rss/search?q=site:insight.kellogg.northwestern.edu+when:7d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Chicago Booth Review",
+      "topic": "ideas",
+      "home": "https://www.chicagobooth.edu/review",
+      "urls": [
+        "https://news.google.com/rss/search?q=site:chicagobooth.edu/review+when:7d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Yale Insights",
+      "topic": "ideas",
+      "home": "https://insights.som.yale.edu",
+      "urls": [
+        "https://news.google.com/rss/search?q=site:insights.som.yale.edu+when:7d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "HBS Working Knowledge",
+      "topic": "ideas",
+      "home": "https://www.library.hbs.edu/working-knowledge",
+      "urls": [
+        "https://news.google.com/rss/search?q=site:library.hbs.edu/working-knowledge+when:7d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "INSEAD Knowledge",
+      "topic": "ideas",
+      "home": "https://knowledge.insead.edu",
+      "urls": [
+        "https://news.google.com/rss/search?q=site:knowledge.insead.edu+when:7d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "London Business School Think",
+      "topic": "ideas",
+      "home": "https://www.london.edu/think",
+      "urls": [
+        "https://news.google.com/rss/search?q=site:london.edu/think+when:7d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "MIT Sloan Ideas Made to Matter",
+      "topic": "ideas",
+      "home": "https://mitsloan.mit.edu/ideas-made-to-matter",
+      "urls": [
+        "https://news.google.com/rss/search?q=site:mitsloan.mit.edu/ideas-made-to-matter+when:7d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "strategy+business",
+      "topic": "ideas",
+      "home": "https://www.strategy-business.com",
+      "urls": [
+        "https://news.google.com/rss/search?q=site:strategy-business.com+when:7d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "BCG Insights",
+      "topic": "ideas",
+      "home": "https://www.bcg.com/publications",
+      "urls": [
+        "https://news.google.com/rss/search?q=site:bcg.com/publications+when:7d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Deloitte Insights",
+      "topic": "ideas",
+      "home": "https://www2.deloitte.com/us/en/insights.html",
+      "urls": [
+        "https://news.google.com/rss/search?q=site:deloitte.com+insights+when:7d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Gallup Workplace",
+      "topic": "ideas",
+      "home": "https://www.gallup.com/workplace",
+      "urls": [
+        "https://news.google.com/rss/search?q=site:news.gallup.com+workplace+when:7d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "SHRM",
+      "topic": "ideas",
+      "home": "https://www.shrm.org",
+      "urls": [
+        "https://news.google.com/rss/search?q=site:shrm.org+when:7d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Charter",
+      "topic": "ideas",
+      "home": "https://www.charterworks.com",
+      "urls": [
+        "https://www.charterworks.com/rss/",
+        "https://news.google.com/rss/search?q=site:charterworks.com+when:7d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "The Conversation \u00b7 Business",
+      "topic": "ideas",
+      "home": "https://theconversation.com/us/business",
+      "urls": [
+        "https://theconversation.com/us/business/articles.atom",
+        "https://news.google.com/rss/search?q=site:theconversation.com+business+when:7d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Brookings",
+      "topic": "ideas",
+      "home": "https://www.brookings.edu",
+      "urls": [
+        "https://www.brookings.edu/feed/",
+        "https://news.google.com/rss/search?q=site:brookings.edu+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Behavioral Scientist",
+      "topic": "ideas",
+      "home": "https://behavioralscientist.org",
+      "urls": [
+        "https://behavioralscientist.org/feed/"
+      ]
+    },
+    {
+      "name": "Aeon",
+      "topic": "ideas",
+      "home": "https://aeon.co",
+      "urls": [
+        "https://aeon.co/feed.rss"
+      ]
+    },
+    {
+      "name": "Big Think",
+      "topic": "ideas",
+      "home": "https://bigthink.com",
+      "urls": [
+        "https://bigthink.com/feed/",
+        "https://news.google.com/rss/search?q=site:bigthink.com+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Noema",
+      "topic": "ideas",
+      "home": "https://www.noemamag.com",
+      "urls": [
+        "https://www.noemamag.com/feed/"
+      ]
+    },
+    {
+      "name": "Knowable Magazine",
+      "topic": "ideas",
+      "home": "https://knowablemagazine.org",
+      "urls": [
+        "https://knowablemagazine.org/rss",
+        "https://news.google.com/rss/search?q=site:knowablemagazine.org+when:7d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
       "name": "Bloomberg Markets",
       "topic": "markets",
       "home": "https://www.bloomberg.com/markets",
@@ -939,6 +1112,113 @@
       "url": "https://news.google.com/rss/search?q=site:reuters.com/business+when:2d&hl=en-US&gl=US&ceid=US:en"
     },
     {
+      "name": "Entrepreneur",
+      "topic": "business",
+      "home": "https://www.entrepreneur.com",
+      "urls": [
+        "https://www.entrepreneur.com/latest.rss",
+        "https://news.google.com/rss/search?q=site:entrepreneur.com+when:2d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Nikkei Asia",
+      "topic": "business",
+      "home": "https://asia.nikkei.com",
+      "urls": [
+        "https://asia.nikkei.com/rss/feed/nar",
+        "https://news.google.com/rss/search?q=site:asia.nikkei.com+when:2d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "South China Morning Post \u00b7 Business",
+      "topic": "business",
+      "home": "https://www.scmp.com/business",
+      "urls": [
+        "https://www.scmp.com/rss/92/feed",
+        "https://news.google.com/rss/search?q=site:scmp.com/business+when:2d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Retail Dive",
+      "topic": "business",
+      "home": "https://www.retaildive.com",
+      "urls": [
+        "https://www.retaildive.com/feeds/news/",
+        "https://news.google.com/rss/search?q=site:retaildive.com+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Supply Chain Dive",
+      "topic": "business",
+      "home": "https://www.supplychaindive.com",
+      "urls": [
+        "https://www.supplychaindive.com/feeds/news/",
+        "https://news.google.com/rss/search?q=site:supplychaindive.com+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Marketplace",
+      "topic": "business",
+      "home": "https://www.marketplace.org",
+      "urls": [
+        "https://www.marketplace.org/feed/",
+        "https://news.google.com/rss/search?q=site:marketplace.org+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Digiday",
+      "topic": "business",
+      "home": "https://digiday.com",
+      "urls": [
+        "https://digiday.com/feed/",
+        "https://news.google.com/rss/search?q=site:digiday.com+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Modern Retail",
+      "topic": "business",
+      "home": "https://www.modernretail.co",
+      "urls": [
+        "https://www.modernretail.co/feed/",
+        "https://news.google.com/rss/search?q=site:modernretail.co+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Crain's New York Business",
+      "topic": "business",
+      "home": "https://www.crainsnewyork.com",
+      "urls": [
+        "https://news.google.com/rss/search?q=site:crainsnewyork.com+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Adweek",
+      "topic": "business",
+      "home": "https://www.adweek.com",
+      "urls": [
+        "https://www.adweek.com/feed/",
+        "https://news.google.com/rss/search?q=site:adweek.com+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "CNN \u00b7 Business",
+      "topic": "business",
+      "home": "https://www.cnn.com/business",
+      "urls": [
+        "https://news.google.com/rss/search?q=site:cnn.com/business+when:2d&hl=en-US&gl=US&ceid=US:en"
+      ],
+      "outlet": "CNN"
+    },
+    {
+      "name": "AP News \u00b7 Business",
+      "topic": "business",
+      "home": "https://apnews.com/business",
+      "urls": [
+        "https://news.google.com/rss/search?q=site:apnews.com+business+when:2d&hl=en-US&gl=US&ceid=US:en"
+      ],
+      "outlet": "AP News"
+    },
+    {
       "name": "WSJ \u00b7 Markets",
       "topic": "markets",
       "home": "https://www.wsj.com/finance",
@@ -953,6 +1233,203 @@
       "topic": "markets",
       "home": "https://www.reuters.com/markets/",
       "url": "https://news.google.com/rss/search?q=site:reuters.com/markets+when:2d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "name": "Barron's",
+      "topic": "markets",
+      "home": "https://www.barrons.com",
+      "urls": [
+        "https://news.google.com/rss/search?q=site:barrons.com+when:2d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Yahoo Finance",
+      "topic": "markets",
+      "home": "https://finance.yahoo.com",
+      "urls": [
+        "https://finance.yahoo.com/news/rssindex",
+        "https://news.google.com/rss/search?q=site:finance.yahoo.com+when:2d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Kiplinger",
+      "topic": "markets",
+      "home": "https://www.kiplinger.com",
+      "urls": [
+        "https://www.kiplinger.com/feed/all",
+        "https://news.google.com/rss/search?q=site:kiplinger.com+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Morningstar",
+      "topic": "markets",
+      "home": "https://www.morningstar.com",
+      "urls": [
+        "https://news.google.com/rss/search?q=site:morningstar.com+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Investor's Business Daily",
+      "topic": "markets",
+      "home": "https://www.investors.com",
+      "urls": [
+        "https://www.investors.com/feed/",
+        "https://news.google.com/rss/search?q=site:investors.com+when:2d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "TheStreet",
+      "topic": "markets",
+      "home": "https://www.thestreet.com",
+      "urls": [
+        "https://www.thestreet.com/.rss/full/",
+        "https://news.google.com/rss/search?q=site:thestreet.com+when:2d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Federal Reserve",
+      "topic": "markets",
+      "home": "https://www.federalreserve.gov",
+      "urls": [
+        "https://www.federalreserve.gov/feeds/press_all.xml",
+        "https://news.google.com/rss/search?q=site:federalreserve.gov+when:7d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Bureau of Labor Statistics",
+      "topic": "markets",
+      "home": "https://www.bls.gov",
+      "urls": [
+        "https://www.bls.gov/feed/bls_latest.rss",
+        "https://news.google.com/rss/search?q=site:bls.gov+when:7d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Bureau of Economic Analysis",
+      "topic": "markets",
+      "home": "https://www.bea.gov",
+      "urls": [
+        "https://apps.bea.gov/rss/rss.xml",
+        "https://news.google.com/rss/search?q=site:bea.gov+when:7d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "SEC",
+      "topic": "markets",
+      "home": "https://www.sec.gov",
+      "urls": [
+        "https://www.sec.gov/news/pressreleases.rss",
+        "https://news.google.com/rss/search?q=site:sec.gov+when:7d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "IMF",
+      "topic": "markets",
+      "home": "https://www.imf.org",
+      "urls": [
+        "https://www.imf.org/en/News/RSS?Language=ENG",
+        "https://news.google.com/rss/search?q=site:imf.org+when:7d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Liberty Street Economics (NY Fed)",
+      "topic": "markets",
+      "home": "https://libertystreeteconomics.newyorkfed.org",
+      "urls": [
+        "https://libertystreeteconomics.newyorkfed.org/feed/"
+      ]
+    },
+    {
+      "name": "Calculated Risk",
+      "topic": "markets",
+      "home": "https://www.calculatedriskblog.com",
+      "urls": [
+        "https://www.calculatedriskblog.com/feeds/posts/default"
+      ]
+    },
+    {
+      "name": "CoinDesk",
+      "topic": "markets",
+      "home": "https://www.coindesk.com",
+      "urls": [
+        "https://www.coindesk.com/arc/outboundfeeds/rss/",
+        "https://news.google.com/rss/search?q=site:coindesk.com+when:2d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Bankrate",
+      "topic": "markets",
+      "home": "https://www.bankrate.com",
+      "urls": [
+        "https://news.google.com/rss/search?q=site:bankrate.com+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "American Banker",
+      "topic": "markets",
+      "home": "https://www.americanbanker.com",
+      "urls": [
+        "https://news.google.com/rss/search?q=site:americanbanker.com+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Pensions & Investments",
+      "topic": "markets",
+      "home": "https://www.pionline.com",
+      "urls": [
+        "https://news.google.com/rss/search?q=site:pionline.com+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "St. Louis Fed",
+      "topic": "markets",
+      "home": "https://www.stlouisfed.org",
+      "urls": [
+        "https://news.google.com/rss/search?q=site:stlouisfed.org+when:7d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "HousingWire",
+      "topic": "markets",
+      "home": "https://www.housingwire.com",
+      "urls": [
+        "https://www.housingwire.com/feed/",
+        "https://news.google.com/rss/search?q=site:housingwire.com+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Institutional Investor",
+      "topic": "markets",
+      "home": "https://www.institutionalinvestor.com",
+      "urls": [
+        "https://news.google.com/rss/search?q=site:institutionalinvestor.com+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "InvestmentNews",
+      "topic": "markets",
+      "home": "https://www.investmentnews.com",
+      "urls": [
+        "https://www.investmentnews.com/feed",
+        "https://news.google.com/rss/search?q=site:investmentnews.com+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Money",
+      "topic": "markets",
+      "home": "https://money.com",
+      "urls": [
+        "https://money.com/feed/",
+        "https://news.google.com/rss/search?q=site:money.com+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "U.S. Treasury",
+      "topic": "markets",
+      "home": "https://home.treasury.gov",
+      "urls": [
+        "https://news.google.com/rss/search?q=site:home.treasury.gov+when:7d&hl=en-US&gl=US&ceid=US:en"
+      ]
     },
     {
       "name": "CNN",
@@ -1064,6 +1541,94 @@
       "urls": [
         "https://www.sfgate.com/bayarea/feed/Bay-Area-News-429.php",
         "https://news.google.com/rss/search?q=site:sfgate.com+when:2d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "AP News",
+      "topic": "news",
+      "home": "https://apnews.com",
+      "urls": [
+        "https://news.google.com/rss/search?q=site:apnews.com+when:2d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "USA Today",
+      "topic": "news",
+      "home": "https://www.usatoday.com",
+      "urls": [
+        "https://rssfeeds.usatoday.com/usatoday-NewsTopStories",
+        "https://news.google.com/rss/search?q=site:usatoday.com+when:2d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Politico",
+      "topic": "news",
+      "home": "https://www.politico.com",
+      "urls": [
+        "https://rss.politico.com/politics-news.xml",
+        "https://news.google.com/rss/search?q=site:politico.com+when:2d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "The Hill",
+      "topic": "news",
+      "home": "https://thehill.com",
+      "urls": [
+        "https://thehill.com/news/feed/",
+        "https://news.google.com/rss/search?q=site:thehill.com+when:2d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "The Atlantic",
+      "topic": "news",
+      "home": "https://www.theatlantic.com",
+      "urls": [
+        "https://www.theatlantic.com/feed/all/",
+        "https://news.google.com/rss/search?q=site:theatlantic.com+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "TIME",
+      "topic": "news",
+      "home": "https://time.com",
+      "urls": [
+        "https://time.com/feed/",
+        "https://news.google.com/rss/search?q=site:time.com+when:2d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "The Christian Science Monitor",
+      "topic": "news",
+      "home": "https://www.csmonitor.com",
+      "urls": [
+        "https://rss.csmonitor.com/feeds/all",
+        "https://news.google.com/rss/search?q=site:csmonitor.com+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "The 19th",
+      "topic": "news",
+      "home": "https://19thnews.org",
+      "urls": [
+        "https://19thnews.org/feed/",
+        "https://news.google.com/rss/search?q=site:19thnews.org+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Semafor",
+      "topic": "news",
+      "home": "https://www.semafor.com",
+      "urls": [
+        "https://www.semafor.com/rss.xml",
+        "https://news.google.com/rss/search?q=site:semafor.com+when:2d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "name": "Chicago Tribune",
+      "topic": "news",
+      "home": "https://www.chicagotribune.com",
+      "urls": [
+        "https://news.google.com/rss/search?q=site:chicagotribune.com+when:2d&hl=en-US&gl=US&ceid=US:en"
       ]
     }
   ],
