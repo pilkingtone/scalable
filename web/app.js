@@ -336,7 +336,7 @@
     d.topics.forEach((t) => {
       const list = all.filter((o) => o.topic === t.id).sort((a, b) => key(a.name).localeCompare(key(b.name)));
       if (!list.length) return;
-      const col = el("section");
+      const col = el("section", list.length > 20 ? "big" : null);
       col.appendChild(el("h4", null, `${t.name} (${list.length})`));
       const ul = el("ul");
       list.forEach((o) => {
