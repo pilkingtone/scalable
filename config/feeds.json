@@ -411,7 +411,10 @@
       "name": "SlashGear",
       "topic": "tech",
       "home": "https://www.slashgear.com",
-      "url": "https://www.slashgear.com/feed/"
+      "urls": [
+        "https://www.slashgear.com/feed/",
+        "https://news.google.com/rss/search?q=site:slashgear.com+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
     },
     {
       "name": "The Hacker News",

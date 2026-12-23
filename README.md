@@ -10,7 +10,7 @@ The top tech and business stories, all in one place. A headline aggregator in th
 - **Share** on each story copies a link to it (or opens the phone's share sheet). The link keeps working while the story is on the site, even if its lead headline changes.
 - **Choose sources**: in the Sources list at the bottom, readers can untick outlets to hide their headlines. The choice is saved in their browser only.
 - **Light / Dark** switch in the header.
-- **Quiet feeds**: the pipeline remembers when each source last had headlines (`data/health.json`). Sources with none for 48 hours are marked "quiet" in the Sources list, and the workflow keeps one GitHub issue titled "Quiet feeds" listing them; it closes itself when they recover.
+- **Quiet feeds**: the pipeline remembers when each source's feed last worked (`data/health.json`). Sources whose feed fails or comes back empty for 48 hours are marked "quiet" in the Sources list, and the workflow keeps one GitHub issue titled "Quiet feeds" listing them; it closes itself when they recover.
 - **Data files**: `web/data/feeds.json` (stories, loaded by every page) and `web/data/sources.json` (each source's latest headlines, loaded only for Columns, List and search).
 
 AI notes (optional): if the `ANTHROPIC_API_KEY` repository secret is set, each run asks Claude to write a one-sentence summary, a "Why it matters" line and a short label for the stories on screen, using only the outlets' headlines and feed summaries. Notes are cached in `data/ai_cache.json`, so each story is written once. Without the key, cards show the publisher's own feed summary and no "Why it matters".

@@ -23,7 +23,7 @@ from .http import get
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "config" / "feeds.json"
 OUT_DIR = ROOT / "web" / "data"
-HEALTH = ROOT / "data" / "health.json"      # when each source last had headlines
+HEALTH = ROOT / "data" / "health.json"      # when each source's feed last worked
 QUIET_REPORT = ROOT / "data" / "quiet_feeds.md"
 QUIET_HOURS = 48
 ATOM = "{http://www.w3.org/2005/Atom}"
@@ -225,7 +225,7 @@ def is_deal_post(title: str) -> bool:
 
 def track_health(cfg: dict, shown: set[str], now: datetime, path: Path | None = None,
                  report: Path | None = None) -> list[dict]:
-    """Remember when each source last had headlines; return those quiet for QUIET_HOURS+.
+    """Remember when each source last worked; return those broken or empty for QUIET_HOURS+.
 
     Also writes a Markdown report of the quiet sources (the workflow posts it as a GitHub
     issue), or removes it once every source is healthy again.
@@ -249,7 +249,7 @@ def track_health(cfg: dict, shown: set[str], now: datetime, path: Path | None = 
             quiet.append({"name": n, "since": seen[n], "days": round((now - last).total_seconds() / 86400, 1)})
     quiet.sort(key=lambda q: q["since"])
     if quiet:
-        lines = [f"{len(quiet)} source(s) have had no headlines for {QUIET_HOURS}+ hours. "
+        lines = [f"{len(quiet)} source(s) have failed or returned no items for {QUIET_HOURS}+ hours. "
                  "Check their feed URLs in `config/feeds.json`, or remove them.", "",
                  "| Source | Last headlines | Days quiet |", "|---|---|---|"]
         lines += [f"| {q['name']} | {q['since'][:16].replace('T', ' ')} UTC | {q['days']} |" for q in quiet]
@@ -301,7 +301,9 @@ def run(out_dir: Path = OUT_DIR, max_age_hours: float = 0.5) -> dict:
             newest = max((i["published"] for i in items if i["published"]), default=None)
             warnings.append(f"{src['name']}: feed loaded but no recent headlines ({len(items)} items"
                             + (f", newest {newest:%Y-%m-%d})" if newest else ")"))
-    quiet = track_health(cfg, shown, now)
+    # "Quiet" means broken or empty (fetch failed or no items at all), not merely a source
+    # that posts rarely (e.g. a monthly magazine whose newest item is a few weeks old).
+    quiet = track_health(cfg, {src["name"] for src, items in fetched if items}, now)
     generated = now.replace(tzinfo=None).isoformat(timespec="seconds") + "Z"
     kept = _cap(stories, cfg)
     for c in kept:
