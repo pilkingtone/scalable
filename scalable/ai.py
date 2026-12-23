@@ -109,6 +109,8 @@ def enrich(stories: list[dict], cfg: dict) -> dict:
             break
         except anthropic.APIStatusError as e:
             errors.append(f"API error {e.status_code}: {e.message}")
+            if e.status_code in (400, 401, 403) and not written:
+                break   # key, permission or billing problem: every other batch would fail the same way
             continue
         except anthropic.APIConnectionError as e:
             errors.append(f"connection error: {e}")
@@ -137,4 +139,5 @@ def enrich(stories: list[dict], cfg: dict) -> dict:
         if s["id"] in cache:
             s["ai"] = {k: cache[s["id"]][k] for k in ("summary", "why_it_matters", "label")}
     print(f"[scalable] AI notes: {written} new, {len(todo) - written} pending" + (f"; {'; '.join(errors)}" if errors else ""), flush=True)
-    return {"enabled": True, "model": MODEL, "new": written, "errors": errors}
+    shown = sum(1 for s in stories if s.get("ai"))
+    return {"enabled": shown > 0, "model": MODEL, "new": written, "shown": shown, "errors": errors[:3]}
