@@ -299,10 +299,55 @@
   function renderMeta() {
     const d = state.data;
     const m = document.getElementById("meta"); m.replaceChildren();
-    m.append("Updated ", el("strong", null, fmtTime(d.generated_at)), ` · ${d.sources.length} sources · refreshed about every 30 minutes`);
-    document.getElementById("sources-note").textContent = "Sources: " + d.sources.map((x) => x.name).join(", ") + ".";
+    m.append("Updated ", el("strong", null, fmtTime(d.generated_at)), ` · ${outlets(d).length} outlets · refreshed about every 30 minutes`);
+    renderSources(d);
     if (d.ai && d.ai.enabled) document.getElementById("ai-note").textContent =
       " Story summaries, “Why it matters” notes and story labels are written by AI from the outlets' own headlines and feed summaries, and may contain mistakes; follow the links for the full reporting.";
+  }
+
+  /* ---------------- sources list ---------------- */
+  // One entry per outlet: "Reuters · Technology", "Reuters · Business" and "Reuters" become
+  // "Reuters" (sources may also name their outlet in config), filed under one section (the
+  // feed named just like the outlet, else its most general section) and linked to its homepage.
+  const SECTION_RANK = ["news", "business", "markets", "tech", "ideas"];
+  function outlets(d) {
+    const by = new Map();
+    d.sources.forEach((s) => {
+      const name = s.outlet || s.name.split(" · ")[0].trim();
+      if (!by.has(name)) by.set(name, []);
+      by.get(name).push(s);
+    });
+    return [...by].map(([name, feeds]) => {
+      if (feeds.length === 1 && feeds[0].name === name) return {name, home: feeds[0].home, topic: feeds[0].topic, feeds: 1};
+      const main = feeds.find((f) => f.name === name)
+        || [...feeds].sort((a, b) => SECTION_RANK.indexOf(a.topic) - SECTION_RANK.indexOf(b.topic))[0];
+      let home = main.home;
+      try { home = new URL(main.home).origin; } catch (e) { /* keep */ }
+      return {name, home, topic: main.topic, feeds: feeds.length};
+    });
+  }
+
+  function renderSources(d) {
+    const box = document.getElementById("sources-note"); box.replaceChildren();
+    const all = outlets(d), key = (n) => n.replace(/^the\s+/i, "").toLowerCase();
+    const det = el("details", "sources");
+    det.appendChild(el("summary", null, `Sources · ${all.length} outlets`));
+    const grid = el("div", "sources-grid");
+    d.topics.forEach((t) => {
+      const list = all.filter((o) => o.topic === t.id).sort((a, b) => key(a.name).localeCompare(key(b.name)));
+      if (!list.length) return;
+      const col = el("section");
+      col.appendChild(el("h4", null, `${t.name} (${list.length})`));
+      const ul = el("ul");
+      list.forEach((o) => {
+        const li = el("li"), a = link(o.name, o.home);
+        if (o.feeds > 1) a.title = `${o.feeds} feeds across Scalable's sections`;
+        li.appendChild(a); ul.appendChild(li);
+      });
+      col.appendChild(ul); grid.appendChild(col);
+    });
+    det.append(grid, el("p", "sources-foot", "Outlets that feed several sections are listed once, under their main one."));
+    box.appendChild(det);
   }
 
   /* ---------------- theme ---------------- */

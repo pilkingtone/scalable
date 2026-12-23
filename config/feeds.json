@@ -344,13 +344,15 @@
       "urls": [
         "https://feeds.content.dowjones.io/public/rss/RSSWSJD",
         "https://feeds.a.dj.com/rss/RSSWSJD.xml"
-      ]
+      ],
+      "outlet": "The Wall Street Journal"
     },
     {
       "name": "Bloomberg Technology",
       "topic": "tech",
       "home": "https://www.bloomberg.com/technology",
-      "url": "https://feeds.bloomberg.com/technology/news.rss"
+      "url": "https://feeds.bloomberg.com/technology/news.rss",
+      "outlet": "Bloomberg"
     },
     {
       "name": "Forbes \u00b7 Innovation",
@@ -362,7 +364,8 @@
       "name": "CNBC Technology",
       "topic": "tech",
       "home": "https://www.cnbc.com/technology/",
-      "url": "https://www.cnbc.com/id/19854910/device/rss/rss.html"
+      "url": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
+      "outlet": "CNBC"
     },
     {
       "name": "The Guardian \u00b7 Technology",
@@ -374,7 +377,8 @@
       "name": "BBC Technology",
       "topic": "tech",
       "home": "https://www.bbc.com/news/technology",
-      "url": "https://feeds.bbci.co.uk/news/technology/rss.xml"
+      "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "outlet": "BBC"
     },
     {
       "name": "TechRepublic",
@@ -431,13 +435,15 @@
       "name": "NPR \u00b7 Technology",
       "topic": "tech",
       "home": "https://www.npr.org/sections/technology/",
-      "url": "https://feeds.npr.org/1019/rss.xml"
+      "url": "https://feeds.npr.org/1019/rss.xml",
+      "outlet": "NPR"
     },
     {
       "name": "CBS News \u00b7 Technology",
       "topic": "tech",
       "home": "https://www.cbsnews.com/technology/",
-      "url": "https://www.cbsnews.com/latest/rss/technology"
+      "url": "https://www.cbsnews.com/latest/rss/technology",
+      "outlet": "CBS News"
     },
     {
       "name": "ABC News \u00b7 Technology",
@@ -724,7 +730,8 @@
       "name": "Bloomberg",
       "topic": "business",
       "home": "https://www.bloomberg.com",
-      "url": "https://feeds.bloomberg.com/business/news.rss"
+      "url": "https://feeds.bloomberg.com/business/news.rss",
+      "outlet": "Bloomberg"
     },
     {
       "name": "Forbes",
@@ -810,7 +817,8 @@
       "name": "Bloomberg Markets",
       "topic": "markets",
       "home": "https://www.bloomberg.com/markets",
-      "url": "https://feeds.bloomberg.com/markets/news.rss"
+      "url": "https://feeds.bloomberg.com/markets/news.rss",
+      "outlet": "Bloomberg"
     },
     {
       "name": "The Economist \u00b7 Finance",
@@ -822,7 +830,8 @@
       "name": "CNBC",
       "topic": "markets",
       "home": "https://www.cnbc.com",
-      "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html"
+      "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+      "outlet": "CNBC"
     },
     {
       "name": "MarketWatch",
@@ -834,7 +843,8 @@
       "name": "Planet Money (NPR)",
       "topic": "markets",
       "home": "https://www.npr.org/sections/money",
-      "url": "https://feeds.npr.org/1017/rss.xml"
+      "url": "https://feeds.npr.org/1017/rss.xml",
+      "outlet": "NPR"
     },
     {
       "name": "The Wall Street Journal",
@@ -843,7 +853,8 @@
       "urls": [
         "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness",
         "https://feeds.a.dj.com/rss/WSJcomUSBusiness.xml"
-      ]
+      ],
+      "outlet": "The Wall Street Journal"
     },
     {
       "name": "The Guardian \u00b7 Business",
@@ -855,7 +866,8 @@
       "name": "BBC Business",
       "topic": "business",
       "home": "https://www.bbc.com/news/business",
-      "url": "https://feeds.bbci.co.uk/news/business/rss.xml"
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "outlet": "BBC"
     },
     {
       "name": "The Washington Post \u00b7 Business",
@@ -867,7 +879,8 @@
       "name": "NPR \u00b7 Business",
       "topic": "business",
       "home": "https://www.npr.org/sections/business/",
-      "url": "https://feeds.npr.org/1006/rss.xml"
+      "url": "https://feeds.npr.org/1006/rss.xml",
+      "outlet": "NPR"
     },
     {
       "name": "PBS NewsHour \u00b7 Economy",
@@ -879,7 +892,8 @@
       "name": "CBS MoneyWatch",
       "topic": "business",
       "home": "https://www.cbsnews.com/moneywatch/",
-      "url": "https://www.cbsnews.com/latest/rss/moneywatch"
+      "url": "https://www.cbsnews.com/latest/rss/moneywatch",
+      "outlet": "CBS News"
     },
     {
       "name": "ABC News \u00b7 Business",
@@ -928,7 +942,8 @@
       "urls": [
         "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain",
         "https://feeds.a.dj.com/rss/RSSMarketsMain.xml"
-      ]
+      ],
+      "outlet": "The Wall Street Journal"
     },
     {
       "name": "Reuters \u00b7 Markets",
@@ -984,7 +999,8 @@
       "name": "NPR News",
       "topic": "news",
       "home": "https://www.npr.org/sections/news/",
-      "url": "https://feeds.npr.org/1001/rss.xml"
+      "url": "https://feeds.npr.org/1001/rss.xml",
+      "outlet": "NPR"
     },
     {
       "name": "PBS NewsHour",
@@ -996,7 +1012,8 @@
       "name": "CBS News",
       "topic": "news",
       "home": "https://www.cbsnews.com",
-      "url": "https://www.cbsnews.com/latest/rss/main"
+      "url": "https://www.cbsnews.com/latest/rss/main",
+      "outlet": "CBS News"
     },
     {
       "name": "ABC News",

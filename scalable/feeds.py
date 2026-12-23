@@ -146,6 +146,7 @@ def compile_sources(fetched: list[tuple[dict, list[dict]]], cfg: dict, now: date
         fresh = [i for i in items if i["published"] is None or (cutoff <= i["published"] <= now + timedelta(hours=2))]
         box = fresh[:n]
         sources.append({"id": _slug(src["name"]), "name": src["name"], "topic": src["topic"], "home": src["home"],
+                        "outlet": src.get("outlet") or src["name"].split(" · ")[0].strip(),
                         "items": [{**i, "published": _iso(i["published"])} for i in box]})
         pool += [{**i, "source": src["name"], "topic": src["topic"]} for i in box if i["published"]]
     seen, top = set(), []
