@@ -312,7 +312,7 @@
   const SECTION_RANK = ["news", "business", "markets", "tech", "ideas"];
   function outlets(d) {
     const by = new Map();
-    d.sources.forEach((s) => {
+    (d.directory || d.sources).forEach((s) => {
       const name = s.outlet || s.name.split(" · ")[0].trim();
       if (!by.has(name)) by.set(name, []);
       by.get(name).push(s);

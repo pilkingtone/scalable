@@ -251,9 +251,12 @@ def run(out_dir: Path = OUT_DIR, max_age_hours: float = 0.5) -> dict:
            "topics": cfg["topics"], "sources": [s for s in sources if s["items"]],
            "top": top, "stories": _cap(stories, cfg),
            "ai": ai_note, "warnings": warnings,
-           "categories": cfg.get("categories", [])}
-    out_dir.mkdir(parents=True, exist_ok=True)
-    (out_dir / "feeds.json").write_text(json.dumps(out))
+           "categories": cfg.get("categories", []),
+           # Every configured source, for the site's sources list (whether or not it has
+           # headlines on this run).
+           "directory": [{"name": c["name"], "topic": c["topic"], "home": c["home"],
+                          "outlet": c.get("outlet") or c["name"].split(" · ")[0].strip()}
+                         for c in cfg["sources"]]}
     # Explain feeds that loaded but produced no headlines (no items, or all too old).
     shown = {s["name"] for s in sources if s["items"]}
     for src, items in fetched:
@@ -261,6 +264,8 @@ def run(out_dir: Path = OUT_DIR, max_age_hours: float = 0.5) -> dict:
             newest = max((i["published"] for i in items if i["published"]), default=None)
             warnings.append(f"{src['name']}: feed loaded but no recent headlines ({len(items)} items"
                             + (f", newest {newest:%Y-%m-%d})" if newest else ")"))
+    out_dir.mkdir(parents=True, exist_ok=True)
+    (out_dir / "feeds.json").write_text(json.dumps(out))
     ok = sum(1 for s in sources if s["items"])
     print(f"[scalable] {ok}/{len(cfg['sources'])} sources with headlines, {len(stories)} stories "
           f"({sum(1 for c in stories if c['n_sources'] > 1)} covered by 2+ sources)", flush=True)
